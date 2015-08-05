@@ -39,5 +39,6 @@ Note that session starts only when necessary and fully automatically. Therefore 
 
 ### core::reg( $name [, $value] )
 
-Retrieves value from the global registry or sets one if `$value` given. Registry is the shy version of PHP gobals
+Retrieves value from the global registry or sets one if `$value` given. Registry is the shy version of PHP globals which are damned by developers community.
 
+Your are free to put there any data to pass it between different modules. ConKit also uses it with certain reserved names.
