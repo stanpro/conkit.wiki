@@ -23,7 +23,7 @@ Retrieves value from the configuration elements pool or sets one if `$value` giv
 
 Recommended place to define configuration is `index.php`. Same of configuration already defined in `config.php` file. It is useful if one copy of core serves several applications. Configuration defined in `index.php` override those set in `config.php`.
 
-Full lust of the [framework reserved configuration names] (COMING SOON)
+Full lust of the [framework reserved configuration names](reserved-configuration)
 
 ### core::req( $name [, $value] [, $storage] [, $expire] )
 
