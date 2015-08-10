@@ -30,7 +30,26 @@ When you expect only single piece of data.
 
 For every other cases when no data retrieved. Though it returns number of effected rows or new auto increment ID in case of INSERT.
 
+## sql::data( $value1 [, $value2] [, $value3] ... )
+
+Sets data before query to fill placeholders.
+
 ## sql::lastQuery()
 
 Returns last query executed. It is rather for debug purposes.
+
+## Placeholders
+
+Typical case of placeholder usage:
+
+    sql::data($id);
+    $result= sql::getRow("SELECT * FROM `users` WHERE `userid`=?i");
+
+.
+
+    sql::data($username, $id);
+    $result= sql::query("UPDATE `users` SET `username`=?w8 WHERE `userid`=?i");
+   
+
+
 
