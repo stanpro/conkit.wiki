@@ -64,4 +64,4 @@ Engine consists from the set of library functions which wrapped in few classes. 
 - [core](class-core)
 - [cms](class-cms)
 - [debug](class-debug)
-- [sql](class-core)
+- [sql](class-sql)
