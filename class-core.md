@@ -116,7 +116,7 @@ Test given `$value` against `$rule` and returns value if necessary corrected to 
 
 - **range** -- an array with possible options `array('USD','EUR','GBP')`. First will be assigned if no match. Or it can be string of the following format `"1-8,12,15,17-20"`
 - **valid** -- string of combination following key symbols:
-* **w** -- alphanumeric word
+  * **w** -- alphanumeric word
 			if (strpos($rule['valid'],'i')!==false) $value= (int)$value;
 			if (strpos($rule['valid'],'h')!==false) $value= htmlspecialchars($value);
 			if (strpos($rule['valid'],'u')!==false) $value= strtoupper($value);
