@@ -115,13 +115,15 @@ There are two special case codes:
 Test given `$value` against `$rule` and returns value if necessary corrected to comply the rule. Rule is  an array with the following keys:
 
 - **range** -- an array with possible options `array('USD','EUR','GBP')`. First will be assigned if no match. Or it can be string of the following format `"1-8,12,15,17-20"`
-- **valid** -- string of combination following key symbols:
-  * **w** -- alphanumeric word
-			if (strpos($rule['valid'],'i')!==false) $value= (int)$value;
-			if (strpos($rule['valid'],'h')!==false) $value= htmlspecialchars($value);
-			if (strpos($rule['valid'],'u')!==false) $value= strtoupper($value);
-			if (strpos($rule['valid'],'l')!==false) $value= strtoupper($value);
-			if (strpos($rule['valid'],'t')!==false) $value= trim($value);
-			if (strpos($rule['valid'],'@
+- **valid** -- string of combination of following key symbols:
+  - **w** -- alphanumeric word
+  - **i** -- integer number
+  - **h** -- turn special symbols to HTML entities
+  - **l** -- convert to lower case
+  - **t** -- trim white spaces
+  - **@** -- email address
+- **size** -- size limit of the value
+- **handler** -- name of a custom function which handles filtering
+- **default** -- default value if filter not passed
 
 ...more documentation to come...
