@@ -125,5 +125,3 @@ Test given `$value` against `$rule` and returns value if necessary corrected to 
 - **size** -- size limit of the string value
 - **handler** -- name of a custom function which handles filtering
 - **default** -- default value if filters not passed
-
-...more documentation to come...
