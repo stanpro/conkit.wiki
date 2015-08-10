@@ -62,6 +62,6 @@ See also working samples included in the code package.
 Engine consists from the set of library functions which wrapped in few classes. There is no god object created during run. All methods of the engine classes are static. Complete list of the engine classes:
 
 - [core](class-core)
-- [sql](class-core)
 - [cms](class-cms)
 - [debug](class-debug)
+- [sql](class-core)
