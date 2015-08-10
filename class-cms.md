@@ -6,7 +6,7 @@ Carries all necessary codes to attach CMS functionality to your application.
 
 Returns URL to login request for content managers.
 
-## cms::anchor( $context [, $title] )
+## cms::anchor( $context [, $title ] )
 
 This function inserts control point on top of block which you may manipulate. Place it right before that block or item which is CMS-ediable.
 
