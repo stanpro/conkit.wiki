@@ -49,7 +49,7 @@ This function creates and returns new context menu object. See how it works on s
         -> label('Delete') -> icon('delete') 
             -> url(core::url('delete-block','id',1)) 
 
-
+.
     $c= cms::context();
     $c-> label('Upload new image') -> icon('file_upload') -> popup(core::url('upload-image'));
     if (core::req('.hide-image'))
