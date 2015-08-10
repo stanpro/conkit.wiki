@@ -100,7 +100,7 @@ This function returns if CMS back=end mode is activated (content manager logged 
 
 ## core::error( $text [, $type=E_USER_NOTICE] )
 
-Triggers PHP-style error wit given text.
+Triggers PHP-style error with given text.
 
 ## core::halt( $code [, $text] )
 
@@ -109,5 +109,19 @@ Complete stops execution and issue given HTTP code together with text. If no tex
 There are two special case codes:
 - For redirect codes 301, 302, 303, 307 `$text` should contain target URL
 - For authorization code 401 `$text` should contain name of the realm
+
+## core::filter( $value, $rule )
+
+Test given `$value` against `$rule` and returns value if necessary corrected to comply the rule. Rule is  an array with the following keys:
+
+- **range** -- an array with possible options `array('USD','EUR','GBP')`. First will be assigned if no match. Or it can be string of the following format `"1-8,12,15,17-20"`
+- **valid** -- string of combination following key symbols:
+* **w** -- alphanumeric word
+			if (strpos($rule['valid'],'i')!==false) $value= (int)$value;
+			if (strpos($rule['valid'],'h')!==false) $value= htmlspecialchars($value);
+			if (strpos($rule['valid'],'u')!==false) $value= strtoupper($value);
+			if (strpos($rule['valid'],'l')!==false) $value= strtoupper($value);
+			if (strpos($rule['valid'],'t')!==false) $value= trim($value);
+			if (strpos($rule['valid'],'@
 
 ...more documentation to come...
