@@ -122,8 +122,8 @@ Test given `$value` against `$rule` and returns value if necessary corrected to 
   - **l** -- convert to lower case
   - **t** -- trim white spaces
   - **@** -- email address
-- **size** -- size limit of the value
+- **size** -- size limit of the string value
 - **handler** -- name of a custom function which handles filtering
-- **default** -- default value if filter not passed
+- **default** -- default value if filters not passed
 
 ...more documentation to come...
