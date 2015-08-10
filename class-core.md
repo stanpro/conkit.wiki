@@ -54,6 +54,47 @@ Returns module name requested by HTML.
 
 This function return URL created from arguments. The way how arguments organized look not very OOPish but simple and less diffuse. `$paramNameX` and `$paramValueX` always go in pair and give `&paramName=value` as result. The pair `"#"`, `"anchorName"` is also axepted.
 
+### core::urlAdd( [$paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
+
+This function return URL created from the current webpage address adding given arguments. If `$paramValueX` set tu NULL then `$paramNameX` will be deleted from the current URL. Function without any parameters will return current URL as it is.
+
+### core::redirect( $modelName [, $paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
+
+This function stop execution and redirects to another module within current application. Parameters are the same as in `core::url()`. If yo need to redirect to any other resource in the net then use `core:halt()` with appropiate 30X HTTP codes.
+
+### core::args( [$no] )
+
+This function return argument[s] passed to module calling as sub-model (see `core::insert()`). `$no` is the number of argument in the list. Omitting `$no` will return array of all arguments.
+
+### core::vars( $name [, $value] )
+
+This function works petty similar like global registry `core::reg()` except it works with local registry during execution of a module. It is one of the best way to pass data from model to template.
+
+### core::prepend( $target, $type, $value )
+### core::prepend( $target, $value )
+### core::prepend( $target )
+
+Prepend is the way to pass information to **pre-model** and **post-model**. Even though header semantically goes before body in ConKit pre-model and post-model executed at very end after main module already ran. Firstly you have to define target point and give it name. One of the most used targets is "head".
+
+   <html>
+       <head>
+           <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+           <?=prepend("head")?>
+       </head>
+       <body>
+           ....
+
+Here all you have prepended to the head will be inserted. Samples of prepends:
+
+- core::prepend('head', 'title', 'My text') // will generate `<title>My text<title>`
+- similarly for 'description', 'keywords', 'charset', 'favicon'
+- core::prepend('head', 'css', 'mystyle.css') // will generate `<link rel="stylesheet" type="text/css" href="mystyle.css" />`
+- core::prepend('head', 'js', 'myscrip.js') // will generate `<script type="text/javascript" src="myscript.js"></script>`
+- core::prepend('head', 'script', 'alert("Hello");') // will generate `<script>alert("Hello");</script>`
+- core::prepend('head', '<script>alert("Hello");</script>') // will get same result
+- core::prepend('head', 'jquery') // will connect to jquery library from one of CDN server defined in config
+- core::prepend('head', 'Any text') // will insert 'Any text' to the `<head>` section
+
 
 
 ...more documentation to come...
