@@ -55,5 +55,7 @@ Typical case of placeholder usage:
     sql::data($userdata); //$userdata is associative array
     sql::query("INSERT INTO `users` SET ?");
    
-
+Nomenclature of symbols after "?" is the same as in `core::filter()`. Additionally can use:
+- "d" symbol convert UNIX time to MySQL DATETIME
+- numeral symbols limits value size to the given number 
 
