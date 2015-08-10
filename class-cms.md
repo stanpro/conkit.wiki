@@ -63,3 +63,31 @@ This function creates and returns new context menu object. See how it works on s
     }
 
 For the icon codes refer to [Google Material icons](https://www.google.com/design/icons/)
+
+## cms::form()
+
+This function creates and returns new unified form object. This form is usually appear in popup box when "Edit" action called. Though developer is free to write any code there we offer this unified form which is easy to setup.
+
+Form object is similar to context menu object. See how it works on sample:
+
+    cms::form() 
+    -> method('post') -> action(core::urlAdd('cms-form-action','save'))
+    -> hidden('id') -> value($id)
+    -> input("headline") -> label('Headline') -> value($block["headline"])
+    -> input("subheadline") -> label('SubHeadline') -> value($block["subheadline"])
+    -> textarea("text") -> label('Text') -> value($block["text"])
+    -> submit('Save')
+    -> display()
+
+If names of the form elements match those in data array it can be even easier:
+
+    cms::form() 
+    -> method('post') -> action(core::urlAdd('cms-form-action','save'))
+    -> data($block)
+    -> hidden('id') -> value($id)
+    -> input("headline") -> label('Headline')
+    -> input("subheadline") -> label('SubHeadline')
+    -> textarea("text") -> label('Text')
+    -> submit('Save')
+    -> display()
+
