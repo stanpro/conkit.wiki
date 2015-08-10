@@ -34,16 +34,3 @@ For every other cases when no data retrieved. Though it returns number of effect
 
 Returns last query executed. It is rather for debug purposes.
 
-## Placeholders?
-
-Placeholder are important part for SQL security. But all existing placeholders are not satisfying for us. unnamed placeholders brings cognitive dissonance. Actual data is in place while position pointer in another. Whenever you change query you need to watch if the list of data still accordingly.
-
-Named placeholders removes such problem but got another. All call for the query became wordy and bulky. Instead  if simply put a variable you need to organize in array, etc. Too much to type.
-
-So we came out with our own kind placeholders. They are not perfect but satisfying for our work. Syntax of the placeholder is following:
-
-    ::rules::data::
-
-Where "::" are the placeholder brackets. "rules" is set of one-symbol rules applied to the data. And "data" is the actual data proposed initially. For instance: 
-
-    sql::gerRow("SELECT * FROM `users` WHERE `username`==::8::$username::");
