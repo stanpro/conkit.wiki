@@ -48,8 +48,12 @@ Typical case of placeholder usage:
 .
 
     sql::data($username, $id);
-    $result= sql::query("UPDATE `users` SET `username`=?w8 WHERE `userid`=?i");
+    sql::query("UPDATE `users` SET `username`=?w8 WHERE `userid`=?i");
    
+.
 
+    sql::data($userdata); //$userdata is associative array
+    sql::query("INSERT INTO `users` SET ?");
+   
 
 
