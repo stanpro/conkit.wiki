@@ -91,3 +91,4 @@ If names of the form elements match those in data array it can be even easier:
     -> submit('Save')
     -> display()
 
+See also sample supplied with the code package to understand where and how to use form object.
