@@ -64,7 +64,7 @@ This function stop execution and redirects to another module within current appl
 
 ### core::args( [$no] )
 
-This function return argument[s] passed to module calling as sub-model (see `core::insert()`). `$no` is the number of argument in the list. Omitting `$no` will return array of all arguments.
+This function return argument[s] passed to module calling as sub-model (see `core::insert()`). `$no` is the number of an argument in the list. Omitting `$no` will return array of all arguments.
 
 ### core::vars( $name [, $value] )
 
@@ -94,6 +94,20 @@ Here all you have prepended to the head will be inserted. Samples of prepends:
 - core::prepend('head', 'jquery') // will connect to jquery library from one of CDN server defined in config
 - core::prepend('head', 'Any text') // will insert 'Any text' to the `<head>` section
 
+## core::cms()
 
+This function returns if CMS back=end mode is activated (content manager logged in).
+
+## core::error( $text [, $type=E_USER_NOTICE] )
+
+Triggers PHP-style error wit given text.
+
+## core::halt( $code [, $text] )
+
+Complete stops execution and issue given HTTP code together with text. If no text given then standard one for HTTP will be issued.
+
+There are two special case codes:
+- For redirect codes 301, 302, 303, 307 `$text` should contain target URL
+- For authorization code 401 `$text` should contain name of the realm
 
 ...more documentation to come...
