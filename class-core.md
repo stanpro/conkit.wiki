@@ -32,10 +32,28 @@ Retrieves value from the global registry or sets one if `$value` given. Registry
 
 Your are free to put there any data to pass it between different modules. ConKit also uses it with certain reserved names.
 
-### core::insert( $moduleName [, $param1] [, $param2] [, $param3] ... )
+### core::insert( $moduleName [, $param1] [, $param2] ... )
 
 Module may be not the only one at a time called by HTTP request. Any module may act as a sub-module. This function inserts another module at particular place.
 
 As sun as this is kind refurbished `include` in order to retrieve arguments in sub-module you need use special tool. See `core::args()`.
 
-### documentation to come...
+### core::model( $modelName [, $param1] [, $param2] ... )
+
+Sometime you may need to use functionality excerpted to a separate model. Then this function calls only model file without calling template.
+
+### core::library( $modelName )
+
+You may create code say set of library functions for the whole application as e separate model file. if you want to include it only at certain places use this function. If you need it available absolutely always see **pre-models** in configuration.
+
+### core::modelName()
+
+Returns module name requested by HTML.
+
+### core::url( $modelName [, $paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
+
+This function return URL created from arguments. The way how arguments organized look not very OOPish but simple and less diffuse. `$paramNameX` and `$paramValueX` always go in pair and give `&paramName=value` as result. The pair `"#"`, `"anchorName"` is also axepted.
+
+
+
+...more documentation to come...
