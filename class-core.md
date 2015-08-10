@@ -96,7 +96,7 @@ Here all you have prepended to the head will be inserted. Samples of prepends:
 
 ## core::cms()
 
-This function returns if CMS back=end mode is activated (content manager logged in).
+This function returns boolean if CMS back-end mode is activated (content manager logged in).
 
 ## core::error( $text [, $type=E_USER_NOTICE] )
 
