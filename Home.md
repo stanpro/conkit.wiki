@@ -38,6 +38,23 @@ ConKit is MVC-complaint framework. From the explanation above you may see that w
     another.tpl   -- another module template
     another.php   -- another module model
 
+Another option:
+
+    ..
+    [conkit]              -- folder with FW codebase
+    [httpfiles]           -- web accessed directory
+        index.php
+        [models]          -- all models in one place
+            home.php      -- default module template
+            another.php   -- another module model
+        [templates]       -- all templates in place
+            header.php    -- pre-module template
+            footer.php    -- post-module template    
+            home.php      -- default module model
+            another.php   -- another module template
+    
+Model and template files naming flexibly configurable. By default they considered in the same directory as `index.php` and named `mymodule.mod.php` and `mymodule.tpl.php`.
+
 ## Technical implementation
 
 Engine consists from the set of library functions which wrapped in few classes. There is no god object created during run. All methods of the engine classes are static. Complete list of the engine classes:
