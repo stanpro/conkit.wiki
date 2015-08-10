@@ -91,7 +91,6 @@ Here all you have prepended to the head will be inserted. Samples of prepends:
 - core::prepend('head', 'css', 'mystyle.css') // will generate `<link rel="stylesheet" type="text/css" href="mystyle.css" />`
 - core::prepend('head', 'js', 'myscrip.js') // will generate `<script type="text/javascript" src="myscript.js"></script>`
 - core::prepend('head', 'script', 'alert("Hello");') // will generate `<script>alert("Hello");</script>`
-- core::prepend('head', '<script>alert("Hello");</script>') // will get same result
 - core::prepend('head', 'jquery') // will connect to jquery library from one of CDN server defined in config
 - core::prepend('head', 'Any text') // will insert 'Any text' to the `<head>` section
 
