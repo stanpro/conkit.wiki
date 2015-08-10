@@ -8,11 +8,11 @@ Called once in `index.php`. See well commented index sample file in the package.
 
 ### core::config( $name [, $value] )
 
-Retrieves value from the configuration elements pool or sets one if `$value` given. This configuration pool may be used by the framework itself and by a custom application Conkit. The only condition not to fall into [reserved names](reserved-configuration) taken by the framework. 
+Retrieves value from the configuration elements pool or sets one if `$value` given. This configuration pool may be used by the framework itself and by a custom application made with Conkit. The only condition not to fall into [reserved names](reserved-configuration) taken by the framework. 
 
 Recommended place to define configuration is `index.php`. Same of configuration already defined in `config.php` file in `'core'` directory. It is useful if one copy of core serves several applications. Configuration defined in `index.php` override those set in `config.php`.
 
-Full lust of the [framework reserved configuration names](reserved-configuration)
+Full list of the [framework reserved configuration names](reserved-configuration)
 
 ### core::req( $name [, $value] [, $storage] [, $expire] )
 
@@ -31,5 +31,11 @@ Note that session starts only when necessary and fully automatically. Therefore 
 Retrieves value from the global registry or sets one if `$value` given. Registry is the shy version of PHP globals which are damned by developers community.
 
 Your are free to put there any data to pass it between different modules. ConKit also uses it with certain reserved names.
+
+### core::insert( $moduleName [, $param1] [, $param2] [, $param3] ... )
+
+Module may be not the only one at a time called by HTTP request. Any module may act as a sub-module. This function inserts another module at particular place.
+
+As sun as this is kind refurbished `include` in order to retrieve arguments in sub-module you need use special tool. See `core::args()`.
 
 ### documentation to come...
