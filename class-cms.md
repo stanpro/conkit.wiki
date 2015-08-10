@@ -62,3 +62,4 @@ This function creates and returns new context menu object. See how it works on s
         $c-> label('Hide image') -> icon('visibility_off') -> url(core::url('hide-image'));
     }
 
+For the icon codes refer to [Google Material icons](https://www.google.com/design/icons/)
