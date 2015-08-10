@@ -55,6 +55,8 @@ Another option:
     
 Model and template files naming flexibly configurable. By default they considered in the same directory as `index.php` and named `mymodule.mod.php` and `mymodule.tpl.php`.
 
+See also working samples included in the code package.
+
 ## Technical implementation
 
 Engine consists from the set of library functions which wrapped in few classes. There is no god object created during run. All methods of the engine classes are static. Complete list of the engine classes:
