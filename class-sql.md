@@ -46,4 +46,4 @@ So we came out with our own kind placeholders. They are not perfect but satisfyi
 
 Where "::" are the placeholder brackets. "rules" is set of one-symbol rules applied to the data. And "data" is the actual data proposed initially. For instance: 
 
-   scq::gerRow("SELECT * FROM `users` WHERE `username`==::8::$username::");
+    sql::gerRow("SELECT * FROM `users` WHERE `username`==::8::$username::");
