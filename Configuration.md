@@ -23,4 +23,4 @@ jquery          | URL to Jquery library local or CDN. Useful with [`core::prepen
 cms-realm       | String with realm text for basic HTTP authorization
 cms-css         | URL of style sheet for CMS elements. Direct if possible or "?core-module=cms-resource&file=cms.css"
 cms-js          | URL of java script for CMS functionality. Direct if possible or "?core-module=cms-resource&file=cms.js"
-cms-fcolor<br>cms-bcolor<br>cms-bcolor2 | basic color palette for CMS graphical elements
+cms-fcolor<br>cms-bcolor<br>cms-bcolor2 | Color palette for CMS graphical elements
