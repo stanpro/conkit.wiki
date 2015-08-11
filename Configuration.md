@@ -27,7 +27,7 @@ log-file        | Path and name of the log file. If not set, then logging disabl
 error-reporting-lo | Error reporting  level in FW internal code-base
 error-reporting-hi | Error reporting  level in custom application code
 session-vars     | List of pre-registered session variables which filters and populates input request either session set or not. If list is set session will start then always. Structure of the item see [`core::filter()`](class-core#corefilter-value-rule-) with additional "expire".<div>array(<div>&nbsp;&nbsp;'currency' => array('range' => array('GBP','EUR','USD'))</div>);</div>
-cookie-vars     | List of pre-registered cookies which filters and populates input request either cookies set or not. Structure of the item see [`core::filter()`](class-core#corefilter-value-rule-) with additional "expire".<div>array(<div>&nbsp;&nbsp;'curr' => array('range' => array('GBP','EUR','USD'), 'expire' => 0)</div>);</div>
+cookie-vars     | List of pre-registered cookies which filters and populates input request either cookies set or not. Structure of the item see [`core::filter()`](class-core#corefilter-value-rule-) with additional "expire".<div>array(<div>&nbsp;&nbsp;'curr' => array('range' => array('GBP','EUR','USD'), 'expire' => 0),</div><div>&nbsp;&nbsp;'order' => array('range' => array('asc','desc'), 'expire' => 0)</div>);</div>
 jquery          | URL to Jquery library local or CDN. Useful with [`core::prepend()`](class-core#coreprepend-target-type-value-)
 cms-realm       | String with realm text for basic HTTP authorization
 cms-css         | URL of style sheet for CMS elements. Direct if possible or "?core-module=cms-resource&file=cms.css"
