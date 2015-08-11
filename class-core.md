@@ -34,7 +34,7 @@ Your are free to put there any data to pass it between different modules. ConKit
 
 Module may be not the only one at a time called by HTTP request. Any module may act as a sub-module. This function inserts another module at particular place.
 
-As sun as this is kind refurbished `include` in order to retrieve arguments in sub-module you need use special tool. See [core::args()](#coreargs-no-).
+As sun as this is kind refurbished `include` in order to retrieve arguments in sub-module you need use special tool. See [`core::args()`](#coreargs-no-).
 
 ### core::model( $modelName [, $param1] [, $param2] ... )
 
@@ -58,15 +58,15 @@ This function return URL created from the current webpage address adding given a
 
 ### core::redirect( $modelName [, $paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
 
-This function stop execution and redirects to another module within current application. Parameters are the same as in [core::url()](#coreurl). If yo need to redirect to any other resource in the net then use [core:halt()](#corehalt) with appropiate 30X HTTP codes.
+This function stop execution and redirects to another module within current application. Parameters are the same as in [`core::url()`](#coreurl-modelname--paramname1-paramvalue1--paramname2-paramvalue2--). If yo need to redirect to any other resource in the net then use [`core:halt()`](#corehalt-code--text-) with appropiate 30X HTTP codes.
 
 ### <a name="args"></a>core::args( [$no] )
 
-This function return argument[s] passed to module calling as sub-model (see [core::insert()](#coreinsert-modulename--param1--param2--)). `$no` is the number of an argument in the list. Omitting `$no` will return array of all arguments.
+This function return argument[s] passed to module calling as sub-model (see [`core::insert()`](#coreinsert-modulename--param1--param2--)). `$no` is the number of an argument in the list. Omitting `$no` will return array of all arguments.
 
 ### core::vars( $name [, $value] )
 
-This function works petty similar like global registry [core::reg()](#corereg) except it works with local registry during execution of a module. It is one of the best way to pass data from model to template.
+This function works petty similar like global registry [`core::reg()`](#corereg-name--value-) except it works with local registry during execution of a module. It is one of the best way to pass data from model to template.
 
 ### core::prepend( $target, $type, $value )
 ### core::prepend( $target, $value )
