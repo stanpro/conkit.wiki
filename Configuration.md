@@ -15,7 +15,7 @@ To set and read configuration item use [`core::config()`](class-core#coreconfig-
 
 Configuration name  |  Description
 --------------------|---------------
-template-prefix | Prefix before [template](wiki#conkit-dictionary) name in order to build fully qualified path to the file
-template-suffix | Suffix after [template](wiki#conkit-dictionary) name to add file extensions, etc.
-model-prefix    | Prefix before [model](wiki#conkit-dictionary) name in order to build fully qualified path to the file
-model-suffix    | Suffix after [model](wiki#conkit-dictionary) name to add file extensions, etc.
+template-prefix | Prefix before [template](Home#conkit-dictionary) name in order to build fully qualified path to the file
+template-suffix | Suffix after [template](Home#conkit-dictionary) name to add file extensions, etc.
+model-prefix    | Prefix before [model](Home#conkit-dictionary) name in order to build fully qualified path to the file
+model-suffix    | Suffix after [model](Home#conkit-dictionary) name to add file extensions, etc.
