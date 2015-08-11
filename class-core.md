@@ -30,6 +30,10 @@ Retrieves value from the global registry or sets one if `$value` given. Registry
 
 Your are free to put there any data to pass it between different modules. ConKit also uses it with certain reserved names.
 
+This registry may have reserved names which control flow of the execution:
+
+- **run-naked** -- if you set this variable to *true* then no header or footer will be output. Useful for instance for ajax request 
+
 ### core::insert( $moduleName [, $param1] [, $param2] ... )
 
 Module may be not the only one at a time called by HTTP request. Any module may act as a sub-module. This function inserts another module at particular place.
