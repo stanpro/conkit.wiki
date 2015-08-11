@@ -24,6 +24,8 @@ When set new value `$storage` can be `'session'` or `'cookie'` or omitted. Param
 
 Note that session starts only when necessary and fully automatically. Therefore application logic is free of caring about such system details.
 
+Attention regarding session variables which need to be handled secure. Name those variables using dot symbol. For instance "logged.in";
+
 ### core::reg( $name [, $value] )
 
 Retrieves value from the global registry or sets one if `$value` given. Registry is the shy version of PHP globals which are damned by developers community.
