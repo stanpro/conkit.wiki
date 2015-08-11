@@ -15,7 +15,12 @@ To set and read configuration item use [`core::config()`](class-core#coreconfig-
 
 Configuration name  |  Description
 --------------------|---------------
-template-prefix | Prefix before [template](Home#conkit-dictionary) name in order to build fully qualified path to the file
+template-prefix | Prefix before [template](Home#conkit-dictionary) name in order to build path to the file
 template-suffix | Suffix after [template](Home#conkit-dictionary) name to add file extensions, etc.
-model-prefix    | Prefix before [model](Home#conkit-dictionary) name in order to build fully qualified path to the file
+model-prefix    | Prefix before [model](Home#conkit-dictionary) name in order to build path to the file
 model-suffix    | Suffix after [model](Home#conkit-dictionary) name to add file extensions, etc.
+jquery          | URL to Jquery library local or CDN. Useful with [`core::prepend()`](class-core#coreprepend-target-type-value-)
+cms-realm       | String with realm text for basic HTTP authorization
+cms-css         | URL of style sheet for CMS elements. Direct if possible or "?core-module=cms-resource&file=cms.css"
+cms-js          | URL of java script for CMS functionality. Direct if possible or "?core-module=cms-resource&file=cms.js"
+cms-fcolor cms-bcolor cms-bcolor2 | basic color palette for CMS graphical elements
