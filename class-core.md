@@ -4,15 +4,13 @@ Main part of the framework consists of the following methods:
 
 ### core::start()
 
-Called once in `index.php`. See well commented index sample file in the package. No parameters, no returns.
+Called once in `index.php`. See well commented `index.php` sample file in the package. No parameters, no returns.
 
 ### core::config( $name [, $value] )
 
-Retrieves value from the configuration elements pool or sets one if `$value` given. This configuration pool may be used by the framework itself and by a custom application made with Conkit. The only condition not to fall into [reserved names](reserved-configuration) taken by the framework. 
+Retrieves value from the configuration elements pool or sets one if `$value` given. This configuration pool may be used by the framework itself and by a custom application made with Conkit. The only condition not to fall into [reserved names](configuration#reservednames) taken by the framework. 
 
 Recommended place to define configuration is `index.php`. Same of configuration already defined in `config.php` file in `'core'` directory. It is useful if one copy of core serves several applications. Configuration defined in `index.php` override those set in `config.php`.
-
-Full list of the [framework reserved configuration names](reserved-configuration)
 
 ### core::req( $name [, $value] [, $storage] [, $expire] )
 
@@ -36,7 +34,7 @@ Your are free to put there any data to pass it between different modules. ConKit
 
 Module may be not the only one at a time called by HTTP request. Any module may act as a sub-module. This function inserts another module at particular place.
 
-As sun as this is kind refurbished `include` in order to retrieve arguments in sub-module you need use special tool. See `core::args()`.
+As sun as this is kind refurbished `include` in order to retrieve arguments in sub-module you need use special tool. See [core::args()](#coreargs).
 
 ### core::model( $modelName [, $param1] [, $param2] ... )
 
@@ -52,23 +50,23 @@ Returns module name requested by HTML.
 
 ### core::url( $modelName [, $paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
 
-This function return URL created from arguments. The way how arguments organized look not very OOPish but simple and less diffuse. `$paramNameX` and `$paramValueX` always go in pair and give `&paramName=value` as result. The pair `"#"`, `"anchorName"` is also axepted.
+This function return URL created from arguments. The way how arguments organized look not very OOPish but simple and less diffuse. `$paramNameX` and `$paramValueX` always go in pair and give `&paramName=value` as result. The pair `"#"`, `"anchorName"` is also accepted.
 
 ### core::urlAdd( [$paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
 
-This function return URL created from the current webpage address adding given arguments. If `$paramValueX` set tu NULL then `$paramNameX` will be deleted from the current URL. Function without any parameters will return current URL as it is.
+This function return URL created from the current webpage address adding given arguments. If `$paramValueX` set to NULL then `$paramNameX` will be deleted from the current URL. Function without any parameters will return current URL as it is.
 
 ### core::redirect( $modelName [, $paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
 
-This function stop execution and redirects to another module within current application. Parameters are the same as in `core::url()`. If yo need to redirect to any other resource in the net then use `core:halt()` with appropiate 30X HTTP codes.
+This function stop execution and redirects to another module within current application. Parameters are the same as in [core::url()](#coreurl). If yo need to redirect to any other resource in the net then use [core:halt()](#corehalt) with appropiate 30X HTTP codes.
 
 ### core::args( [$no] )
 
-This function return argument[s] passed to module calling as sub-model (see `core::insert()`). `$no` is the number of an argument in the list. Omitting `$no` will return array of all arguments.
+This function return argument[s] passed to module calling as sub-model (see [core::insert()](#coreinsert)). `$no` is the number of an argument in the list. Omitting `$no` will return array of all arguments.
 
 ### core::vars( $name [, $value] )
 
-This function works petty similar like global registry `core::reg()` except it works with local registry during execution of a module. It is one of the best way to pass data from model to template.
+This function works petty similar like global registry [core::reg()](#corereg) except it works with local registry during execution of a module. It is one of the best way to pass data from model to template.
 
 ### core::prepend( $target, $type, $value )
 ### core::prepend( $target, $value )
