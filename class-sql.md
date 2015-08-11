@@ -57,5 +57,5 @@ Typical case of placeholder usage:
    
 Nomenclature of symbols after "?" is the same as in `core::filter()`. Additionally can use:
 - "d" symbol convert UNIX time to MySQL DATETIME
-- numeral symbols limits value size to the given number 
+- numeral symbols limits value length to the given number 
 
