@@ -48,7 +48,7 @@ Sometime you may need to use functionality excerpted to a separate model. Then t
 
 You may create code say set of library functions for the whole application as a separate model file. if you want to include it only at certain places use this function. If you need it available absolutely always see **pre-models** in [configuration](Configuration#reserved-names).
 
-If this library is a class than you can use automatic class load option. In this case name your model "myClass-class" where "myClass" is the name of the class defined in this file and "-class" is conventional addition to avoid naming collisions with other models. When give name to the the file don't forget to wrap "myClass-class" to other things needed for a proper model file. For instance "myClass-class.mod.php".
+If this library is a class than you can use automatic class load option. In this case name your model **myClass-class** where "myClass" is the name of the class defined in this file and "-class" is conventional addition to avoid naming collisions with other models. When give name to the the file don't forget to wrap "myClass-class" to other things needed for a proper model file. For instance **myClass-class.mod.php**.
 
 ### core::modelName()
 
@@ -60,7 +60,7 @@ This function return URL created from arguments. The way how arguments organized
 
 ### core::urlAdd( [$paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
 
-This function return URL created from the current webpage address adding given arguments. If `$paramValueX` set to NULL then `$paramNameX` will be deleted from the current URL. Function without any parameters will return current URL as it is.
+This function return URL created from the current webpage address adding given arguments. If `$paramValueX` set to *null* then `$paramNameX` will be deleted from the current URL. Function without any parameters will return current URL as it is.
 
 ### core::redirect( $modelName [, $paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
 
