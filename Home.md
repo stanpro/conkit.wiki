@@ -22,6 +22,8 @@ If module doesn't need any backstage operations before visualization, then model
 
 Note that sometime it is necessary to do changes in header or footer regarding actual content of the page. Say `<title>`, `<keywords>`, etc. You are able to do it, see [`core::prepend()`](class-core#coreprepend-target-type-value-).
 
+Note also that you are free to send your custom headers at any place of your code. Doesn't matter was there data output already or not.
+
 ## MVC
 
 ConKit is MVC-complaint framework. From the explanation above you may see that we have *model* files as "M" component and *templates* as "V" component. You may say that we miss component "C". Implementation of MVC is not strictly defined and vary from developer to developer. Our experience shows that in most cases "C" component carries routine duplicate information. It can be automatized without big loss. Therefore we embedded it into the framework core code.
