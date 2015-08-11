@@ -15,10 +15,15 @@ To set and read configuration item use [`core::config()`](class-core#coreconfig-
 
 Configuration name  |  Description
 --------------------|---------------
+module-var      | Name oh HTTP variable which carries module name
+default-module  | Which module called by default
+pre-module      | Module automatically shown before requested module
+post-module     | Module automatically shown after requested module
 template-prefix | Prefix before [template](Home#conkit-dictionary) name in order to build path to the file
 template-suffix | Suffix after [template](Home#conkit-dictionary) name to add file extensions, etc.
 model-prefix    | Prefix before [model](Home#conkit-dictionary) name in order to build path to the file
 model-suffix    | Suffix after [model](Home#conkit-dictionary) name to add file extensions, etc.
+log-file        | Path and name of the log file. If not set, then logging disabled
 jquery          | URL to Jquery library local or CDN. Useful with [`core::prepend()`](class-core#coreprepend-target-type-value-)
 cms-realm       | String with realm text for basic HTTP authorization
 cms-css         | URL of style sheet for CMS elements. Direct if possible or "?core-module=cms-resource&file=cms.css"
