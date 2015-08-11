@@ -62,7 +62,7 @@ This function stop execution and redirects to another module within current appl
 
 ### <a name="args"></a>core::args( [$no] )
 
-This function return argument[s] passed to module calling as sub-model (see [core::insert()](#coreinsert)). `$no` is the number of an argument in the list. Omitting `$no` will return array of all arguments.
+This function return argument[s] passed to module calling as sub-model (see [core::insert()](#coreinsert-modulename--param1--param2--)). `$no` is the number of an argument in the list. Omitting `$no` will return array of all arguments.
 
 ### core::vars( $name [, $value] )
 
@@ -74,6 +74,7 @@ This function works petty similar like global registry [core::reg()](#corereg) e
 
 Prepend is the way to pass information to **pre-model** and **post-model**. Even though header semantically goes before body in ConKit pre-model and post-model executed at very end after main module already ran. Firstly you have to define target point and give it name. One of the most used targets is "head".
 
+```html
    <html>
        <head>
            <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
