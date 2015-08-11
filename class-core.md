@@ -34,7 +34,7 @@ Your are free to put there any data to pass it between different modules. ConKit
 
 Module may be not the only one at a time called by HTTP request. Any module may act as a sub-module. This function inserts another module at particular place.
 
-As sun as this is kind refurbished `include` in order to retrieve arguments in sub-module you need use special tool. See [core::args()](#coreargs).
+As sun as this is kind refurbished `include` in order to retrieve arguments in sub-module you need use special tool. See [core::args()](#coreargs-no-).
 
 ### core::model( $modelName [, $param1] [, $param2] ... )
 
