@@ -60,7 +60,7 @@ This function return URL created from the current webpage address adding given a
 
 This function stop execution and redirects to another module within current application. Parameters are the same as in [core::url()](#coreurl). If yo need to redirect to any other resource in the net then use [core:halt()](#corehalt) with appropiate 30X HTTP codes.
 
-### core::args( [$no] )
+### <a name="args"></a>core::args( [$no] )
 
 This function return argument[s] passed to module calling as sub-model (see [core::insert()](#coreinsert)). `$no` is the number of an argument in the list. Omitting `$no` will return array of all arguments.
 
