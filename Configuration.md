@@ -19,6 +19,8 @@ module-var      | Name oh HTTP variable which carries module name
 default-module  | Which module called by default
 pre-module      | Module automatically shown before requested module
 post-module     | Module automatically shown after requested module
+pre-model       | Model with code ran automatically in the beginning
+post-model      | Model with code ran automatically at the end
 template-prefix | Prefix before [template](Home#conkit-dictionary) name in order to build path to the file
 template-suffix | Suffix after [template](Home#conkit-dictionary) name to add file extensions, etc.
 model-prefix    | Prefix before [model](Home#conkit-dictionary) name in order to build path to the file
