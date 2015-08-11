@@ -52,7 +52,7 @@ If this library is a class than you can use automatic class load option. In this
 
 ### core::modelName()
 
-Returns module name requested by HTML.
+Returns module name requested by HTTP.
 
 ### core::url( $modelName [, $paramName1, $paramValue1] [, $paramName2, $paramValue2] ... )
 
