@@ -20,7 +20,7 @@ If module doesn't need any backstage operations before visualization, then model
 
 **Pre-module** and **post-module**. Normally every website consists of header and footer which are more or less persistent and not to be repeated in every page. ConKit provides such mechanism. Whenever you call some module via HTTP request framework automatically wrap it with pre-module and post-module.
 
-Note that sometime it is necessary to do changes in header or footer regarding actual content of the page. Say `<title>`, `<keywords>`, etc. You are able to do it, see `core::prepend()`.
+Note that sometime it is necessary to do changes in header or footer regarding actual content of the page. Say `<title>`, `<keywords>`, etc. You are able to do it, see [`core::prepend()`](class-core#coreprepend-target-type-value-).
 
 ## MVC
 
