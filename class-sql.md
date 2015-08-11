@@ -42,19 +42,21 @@ Returns last query executed. It is rather for debug purposes.
 
 Typical case of placeholder usage:
 
+```php
     sql::data($id);
     $result= sql::getRow("SELECT * FROM `users` WHERE `userid`=?i");
+```
 
-.
-
+```php
     sql::data($username, $id);
     sql::query("UPDATE `users` SET `username`=?w8 WHERE `userid`=?i");
-   
-.
+```
 
+```php
     sql::data($userdata); //$userdata is associative array
     sql::query("INSERT INTO `users` SET ?");
-   
+```
+
 Nomenclature of symbols after "?" is the same as in `core::filter()`. Additionally can use:
 - "d" symbol convert UNIX time to MySQL DATETIME
 - numeral symbols limits value length to the given number 
