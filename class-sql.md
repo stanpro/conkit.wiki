@@ -57,7 +57,7 @@ Typical case of placeholder usage:
     sql::query("INSERT INTO `users` SET ?");
 ```
 
-Nomenclature of symbols after "?" is the same as in `core::filter()`. Additionally can use:
+Nomenclature of symbols after "?" is the same as in [core::filter()](class-core#corefilter-value-rule-). Additionally can use:
 - "d" symbol convert UNIX time to MySQL DATETIME
 - numeral symbols limits value length to the given number 
 
