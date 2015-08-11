@@ -13,8 +13,8 @@ To set and read configuration item use [`core::config()`](class-core#coreconfig-
 
 ## Reserved names
 
--------------------------------------
+--------------------|-----------------
 Configuration name  |  Description
------------------------------------
+--------------------|---------------
 template-prefix | Prefix before [template] name in order to build fully qualified path to the file
 template-suffix | Suffix after [template] name to add file extensions, etc.
