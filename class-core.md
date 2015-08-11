@@ -74,7 +74,7 @@ This function works petty similar like global registry [core::reg()](#corereg) e
 
 Prepend is the way to pass information to **pre-model** and **post-model**. Even though header semantically goes before body in ConKit pre-model and post-model executed at very end after main module already ran. Firstly you have to define target point and give it name. One of the most used targets is "head".
 
-```php
+```html
    <html>
        <head>
            <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
