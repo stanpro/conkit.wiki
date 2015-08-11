@@ -17,3 +17,5 @@ Configuration name  |  Description
 --------------------|---------------
 template-prefix | Prefix before [template] name in order to build fully qualified path to the file
 template-suffix | Suffix after [template] name to add file extensions, etc.
+model-prefix    | Prefix before [model] name in order to build fully qualified path to the file
+model-suffix    | Suffix after [model] name to add file extensions, etc.
