@@ -24,8 +24,8 @@ template-suffix | Suffix after [template](Home#conkit-dictionary) name to add fi
 model-prefix    | Prefix before [model](Home#conkit-dictionary) name in order to build path to the file
 model-suffix    | Suffix after [model](Home#conkit-dictionary) name to add file extensions, etc.
 log-file        | Path and name of the log file. If not set, then logging disabled
-error-reporting-lo | Error reporting  level in FW code-base
-error-reporting-hi | Error reporting  level in custom application
+error-reporting-lo | Error reporting  level in FW internal code-base
+error-reporting-hi | Error reporting  level in custom application code
 jquery          | URL to Jquery library local or CDN. Useful with [`core::prepend()`](class-core#coreprepend-target-type-value-)
 cms-realm       | String with realm text for basic HTTP authorization
 cms-css         | URL of style sheet for CMS elements. Direct if possible or "?core-module=cms-resource&file=cms.css"
