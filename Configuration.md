@@ -26,10 +26,11 @@ model-suffix    | Suffix after [model](Home#conkit-dictionary) name to add file 
 log-file        | Path and name of the log file. If not set, then logging disabled
 error-reporting-lo | Error reporting  level in FW internal code-base
 error-reporting-hi | Error reporting  level in custom application code
+cookie-vars     | List of pre-registered cookies which populates input request either cookies set or not. Structure of the item see [`core::filter()`](class-core#corefilter-value-rule-) with additional "expire".<div>array(<div>&nbsp;&nbsp;'currency' => array('range' => array('GBP','EUR','USD'), 'ezpire' => 0)</div>);</div>
 jquery          | URL to Jquery library local or CDN. Useful with [`core::prepend()`](class-core#coreprepend-target-type-value-)
 cms-realm       | String with realm text for basic HTTP authorization
 cms-css         | URL of style sheet for CMS elements. Direct if possible or "?core-module=cms-resource&file=cms.css"
 cms-js          | URL of java script for CMS functionality. Direct if possible or "?core-module=cms-resource&file=cms.js"
 cms-fcolor<br>cms-bcolor<br>cms-bcolor2 | Color palette for CMS graphical elements
-cms-users       | An array with user credentials<div>array(<div>&nbsp;&nbsp;'user1' => array('password' => 'pass1', 'attr' => ''),</div><div>&nbsp;&nbsp;'user2' => array('password' => 'pass2', 'attr' = >'')</div>);</div>
+cms-users       | An array with user credentials:<div>array(<div>&nbsp;&nbsp;'user1' => array('password' => 'pass1', 'attr' => ''),</div><div>&nbsp;&nbsp;'user2' => array('password' => 'pass2', 'attr' => '')</div>);</div>
 
