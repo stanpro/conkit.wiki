@@ -46,7 +46,9 @@ Sometime you may need to use functionality excerpted to a separate model. Then t
 
 ### core::library( $modelName )
 
-You may create code say set of library functions for the whole application as e separate model file. if you want to include it only at certain places use this function. If you need it available absolutely always see **pre-models** in configuration.
+You may create code say set of library functions for the whole application as a separate model file. if you want to include it only at certain places use this function. If you need it available absolutely always see **pre-models** in [configuration](Configuration#reserved-names).
+
+If this library is a class than you can use automatic class load option. In this case name your model "myClass-class" where "myClass" is the name of the class defined in this file and "-class" is conventional addition to avoid naming collisions with other models. When give name to the the file don't forget to wrap "myClass-class" to other things needed for a proper model file. For instance "myClass-class.mod.php".
 
 ### core::modelName()
 
