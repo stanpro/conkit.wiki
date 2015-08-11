@@ -20,7 +20,7 @@ This function inserts control point on top of block which you may manipulate. Pl
     </div>
     ...
 
-`$context` is the special object which defines contextual menu for this block/item. See `cms::context()`.
+`$context` is the special object which defines contextual menu for this block/item. See [cms::context()](#cmscontext).
 
 ## cms::anchorGlobal( [$context] )
 
