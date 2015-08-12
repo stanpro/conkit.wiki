@@ -74,6 +74,7 @@ Form object is similar to context menu object. Here were offer sample which demo
 cms::form() ->
    -> method('post') -> action(core::urlAdd('cms-form-action','save'))
    -> values($data)  // if values preliminary accumulated in associative array in form of 'name'=>'value'
+                     // individual value() for a field then not necessary.
 
    /* nomenclature of form fields */
    -> text('name') -> label('label') -> value('value')
