@@ -68,10 +68,12 @@ For the icon codes refer to [Google Material icons](https://www.google.com/desig
 
 This function creates and returns new unified form object. This form is usually appear in popup box when "Edit" action called. Though developer is free to write any code there we offer this unified form which is easy to setup.
 
-Form object is similar to context menu object. See how it works on sample:
+Form object is similar to context menu object. Here were offer sample which demonstrates full nomenclature of methods methods. Not all of them needed in real life. Notice indent in this sample. Smaller indent shows method which control form globally, deeper indent shows methods for one particular field. 
 
-    cms::form() 
-    -> method('post') -> action(core::urlAdd('cms-form-action','save'))
+```pho
+cms::form() ->
+   -> method('post') -> action(core::urlAdd('cms-form-action','save'))
+   -> values($data)
     -> hidden('id') -> value($id)
     -> text("headline") -> label('Headline') -> value($block["headline"])
     -> text("subheadline") -> label('SubHeadline') -> value($block["subheadline"])
