@@ -86,7 +86,7 @@ cms::form() ->
       -> multi()      // multiselection
 
    -> checkbox('name') -> label('label') -> value('value')  // for single checkbox
-      -> check('1')   // symbol used if checked
+      -> check('1')   // symbol used if checked, '1' is default
 
    -> checkbox() -> label('label')   // for set of checkboxes
       -> checks($options)   // associative array of checkboxes in form of 'name'=>'label'
