@@ -103,4 +103,4 @@ See also sample supplied with the code package to understand where and how to us
 
 ## cms::formData()
 
-For your convenience this function can extract data got only from the form fields without additional service input data. If you want to remove data from this list then when define form apply `omit()` to those fields.
+For your convenience this function can extract data got only from the form fields without additional service input data. If you put your own service fields and like\ to remove that data from this list then when define form apply `omit()` to those fields.
