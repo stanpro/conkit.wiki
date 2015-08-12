@@ -70,27 +70,33 @@ This function creates and returns new unified form object. This form is usually 
 
 Form object is similar to context menu object. Here were offer sample which demonstrates full nomenclature of methods methods. Not all of them needed in real life. Notice indent in this sample. Smaller indent shows method which control form globally, deeper indent shows methods for one particular field. 
 
-```pho
+```php
 cms::form() ->
    -> method('post') -> action(core::urlAdd('cms-form-action','save'))
-   -> values($data)
-    -> hidden('id') -> value($id)
-    -> text("headline") -> label('Headline') -> value($block["headline"])
-    -> text("subheadline") -> label('SubHeadline') -> value($block["subheadline"])
-    -> textarea("text") -> label('Text') -> value($block["text"])
-    -> submit('Save')
-    -> display()
+   -> values($data)  // if values preliminary accumulated in associative array in form of 'name'=>'value'
 
-If names of the form elements match those in data array it can be even easier:
+   /* nomenclature of form fields */
+   -> text('name') -> label('label') -> value('value')
+   -> textarea('name') -> label('label') -> value('value')
+   -> file('name') -> label('label')
 
-    cms::form() 
-    -> method('post') -> action(core::urlAdd('cms-form-action','save'))
-    -> data($block)
-    -> hidden('id') -> value($id)
-    -> text("headline") -> label('Headline')
-    -> text("subheadline") -> label('SubHeadline')
-    -> textarea("text") -> label('Text')
-    -> submit('Save')
-    -> display()
+   -> select('name') -> label('label') -> value('value')
+      -> options($options)   // associative array of options in form of 'value'=>'label'
+      -> multi()      // multiselection
+
+   -> checkbox('name') -> label('label') -> value('value')  // for single checkbox
+      -> check('1')   // symbol used if checked
+
+   -> checkbox() -> label('label')   // for set of checkboxes
+      -> checks($options)   // associative array of checkboxes in form of 'name'=>'label'
+      -> check('1')   // symbol used if checked
+
+   -> hidden('name') -> value('value')
+   -> static('text')   // just static text
+   -> section()   // horizontal line to split logical parts of the form
+   -> submit('Save')
+
+   -> display()  // output prepared form
+```
 
 See also sample supplied with the code package to understand where and how to use form object.
