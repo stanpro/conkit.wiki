@@ -4,7 +4,9 @@ Carries all necessary codes to attach CMS functionality to your application.
 
 ## cms::loginUrl()
 
-Returns URL to login request for content managers.
+Returns string with URL for login request for content managers. Element with this link is not necessary to be well visible. As soon it is only for the company staff it may be conventionally masked.
+
+We use Basic HTTP Authentication. But logout, re-login, login under another username are possible without closing browser.
 
 ## cms::anchor( $context [, $title ] )
 
