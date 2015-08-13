@@ -10,7 +10,7 @@ We use Basic HTTP Authentication. But logout, re-login, login under another user
 
 ## cms::anchor( $context [, $title ] )
 
-This function inserts control point on top of block which you may manipulate. Place it right before that block or item which is CMS-ediable.
+This function inserts control point on top of block which you may manipulate. Place it right before that block or item which is CMS-editable.
 
     ...
     <?=cms::anchor($context)?>
