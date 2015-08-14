@@ -32,6 +32,6 @@ session-vars     | List of pre-registered session variables which filters and po
 cookie-vars     | List of pre-registered cookies which filters and populates input request either cookies set or not. Structure of the item see [`core::filter()`](class-core#corefilter-value-rule-) with additional "expire".<div>array(<div>&nbsp;&nbsp;'curr' => array('range' => array('GBP','EUR','USD'), 'expire' => 0),</div><div>&nbsp;&nbsp;'order' => array('range' => array('asc','desc'), 'expire' => 0)</div>);</div>
 jquery          | URL to Jquery library local or CDN. Useful with [`core::prepend()`](class-core#coreprepend-target-type-value-)
 cms-realm       | String with realm text for basic HTTP authorization
-cms-fcolor<br>cms-bcolor<br>cms-bcolor2 | Color palette for CMS graphical elements
+cms-fcolor<br>cms-bcolor<br>cms-bcolor2 | Color palette for CMS graphical elements. When change force browser to refresh cache (Ctrl-F5)
 cms-users       | An array with user credentials:<div>array(<div>&nbsp;&nbsp;'user1' => array('password' => 'pass1', 'attr' => ''),</div><div>&nbsp;&nbsp;'user2' => array('password' => 'pass2', 'attr' => '')</div>);</div>
 
