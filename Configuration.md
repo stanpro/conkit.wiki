@@ -34,4 +34,5 @@ jquery          | URL to Jquery library local or CDN. Useful with [`core::prepen
 cms-realm       | String with realm text for basic HTTP authorization
 cms-fcolor<br>cms-bcolor<br>cms-pcolor | Color palette for CMS graphical elements. When change force browser to refresh cache (Ctrl-F5)
 cms-users       | An array with user credentials:<div>array(<div>&nbsp;&nbsp;'user1' => array('password' => 'pass1', 'attr' => ''),</div><div>&nbsp;&nbsp;'user2' => array('password' => 'pass2', 'attr' => '')</div>);</div>
+cms-user-check  | Alternative to embedded way to check user on login. It carries name of the function which does the task. The function accepts two parameters (username and password) and returns string with the user attribute or *false* if login is incorrect
 
